@@ -240,6 +240,11 @@ dialog.cert-dlg .close{margin:10px auto 0;display:block;background:var(--paper);
 .more{margin-top:32px;text-align:center}
 @media (max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.cards{grid-template-columns:1fr}}
+a.card{color:inherit}
+.card .thumb img{object-position:top}
+.card .thumb:has(img){padding:0}
+.card .thumb.ph{background:repeating-linear-gradient(45deg,var(--bg) 0 10px,var(--paper) 10px 20px);font-size:14px}
+.cases-note{margin-top:22px;font-size:13px;color:var(--ink-2)}
 
 /* youtube */
 .yt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -345,6 +350,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <li><a href="#fields-civ">민사</a></li>
           <li><a href="#youtube">유튜브</a></li>
         </ul></li>
+      <li><a href="#cases" data-nav="cases">성공사례</a></li>
     </ul>
     <a class="cta gold" href="#contact">상담 문의</a>
     <button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" id="burger">☰</button>
@@ -536,6 +542,35 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       </div>
     </div>
   </div>
+</div></section>
+
+<section id="cases-home"><div class="wrap">
+  <div class="sec-head">
+    <div class="h-rule"></div>
+    <h2>성공사례</h2>
+    <p>확정된 사건만 올립니다. 판결문 사진을 함께 싣되, 의뢰인과 상대방의 이름·주소 등 개인을 알아볼 수 있는 정보는 가렸습니다.</p>
+  </div>
+  <div class="cards">
+    <!-- 대표 사례: 최대 3건, 이 순서대로 첫 화면에 표시. 나머지는 사례 목록 페이지로 -->
+    <a class="card" href="/cases/officetel-ipju-delay-refund.html">
+      <div class="thumb"><img src="/cases/img/officetel-2026na5310-p1.jpg" alt="부산고등법원 2026나5310 판결문 1면(개인정보 가림)" loading="lazy"><span class="chip">부동산</span></div>
+      <div class="body">
+        <h3>오피스텔 입주지연 계약해제, 위약금과 분양대금 반환 인정</h3>
+        <div class="meta">부산지방법원 · 부산고등법원 · 2026. 11. 선고 · 확정</div>
+        <p class="result">시행사 8,018만 원(1심) + 신탁회사 1억 4,650만 원(1심 기각을 항소심에서 뒤집음)</p>
+      </div>
+    </a>
+    <a class="card" href="/cases/property-division-75-percent.html">
+      <div class="thumb"><img src="/cases/img/divorce-75-p1.jpg" alt="부산가정법원 2022드합202170 판결문 1면(개인정보 가림)" loading="lazy"><span class="chip">이혼·재산분할</span></div>
+      <div class="body">
+        <h3>혼인 30년, 재산분할 비율 아내 75% 인정</h3>
+        <div class="meta">부산가정법원 · 2023. 12. 선고 · 확정</div>
+        <p class="result">남편 청구 약 1억 3,094만 원 → 5,590만 원</p>
+      </div>
+    </a>
+    <!-- CASE_CARDS -->
+  </div>
+  <p class="cases-note">개별 사건의 결과는 사실관계와 증거에 따라 달라지며, 같은 결과를 보장하지 않습니다.</p>
 </div></section>
 
 <!-- 유튜브: 개인 채널로 바뀌면 data-yt-channel 주소와 data-video 3개만 교체 -->
